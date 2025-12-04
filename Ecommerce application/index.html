@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hamari Dukaan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">Hamari Dukaan</div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#" data-view="home-view">Home</a></li>
+      <li><a href="#" data-view="products-view">Products</a></li>
+      <li><a href="#" data-view="cart-view">Cart (<span id="cart-count">0</span>)</a></li>
+      <li><a href="#" data-view="about-view">About</a></li>
+    </ul>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+  </nav>
+</header>
+
+<main>
+  <!-- HOME VIEW -->
+  <section id="home-view" class="view active">
+    <section class="hero hero-split">
+      <div class="hero-text">
+        <h1>Upgrade Your Everyday Tech</h1>
+        <p>Carefully picked headphones, wearables, and gadgets at student‑friendly prices.</p>
+        <a href="#" data-view="products-view" class="btn">Shop Latest Deals</a>
+      </div>
+      <div class="hero-visual">
+        <img src="images/head phones.jpg" alt="Featured products">
+      </div>
+    </section>
+
+    <!-- Benefits strip -->
+    <section class="benefits-strip">
+      <div class="benefit">
+        <h3>Fast Delivery</h3>
+        <p>Pan‑India delivery on most products in 2–5 days.</p>
+      </div>
+      <div class="benefit">
+        <h3>Curated Tech</h3>
+        <p>Limited, high‑quality gadgets instead of endless confusing options.</p>
+      </div>
+      <div class="benefit">
+        <h3>Student Friendly</h3>
+        <p>Pricing and picks that work well for students and professionals.</p>
+      </div>
+    </section>
+
+    <!-- Latest Products on Home -->
+    <section id="home-latest" class="home-latest">
+      <div class="home-latest-header">
+        <h2>Latest Products</h2>
+        <a href="#" data-view="products-view" class="btn-link">View All</a>
+      </div>
+      <div class="product-grid home-latest-grid" id="home-latest-grid"></div>
+    </section>
+  </section>
+
+  <!-- PRODUCTS VIEW -->
+  <section id="products-view" class="view">
+    <section class="toolbar">
+      <input type="text" id="search" placeholder="Search products...">
+      <select id="category-filter">
+        <option value="all">All Categories</option>
+        <option value="audio">Audio</option>
+        <option value="wearable">Wearables</option>
+        <option value="accessories">Accessories</option>
+        <option value="laptop">Laptops</option>
+        <option value="phone">Phones</option>
+      </select>
+      <select id="sort">
+        <option value="default">Sort by</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+      </select>
+    </section>
+
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+
+  <!-- CART VIEW -->
+  <section id="cart-view" class="view">
+    <section class="hero small-hero">
+      <h1>Your Cart</h1>
+      <p>Review your selected items, update quantities, and continue shopping or proceed to checkout.</p>
+    </section>
+
+    <section class="cart-page">
+      <div class="cart-panel">
+        <h2>Cart Items</h2>
+        <div id="cart-items"></div>
+      </div>
+
+      <aside class="cart-summary-panel">
+        <h3>Order Summary</h3>
+        <div class="cart-summary-line">
+          <span>Subtotal</span>
+          <span id="cart-total">₹0.00</span>
+        </div>
+        <p class="cart-note">Taxes and shipping are calculated at checkout (demo).</p>
+        <button id="checkout-btn" class="btn">Proceed to Checkout</button>
+        <button id="clear-cart" class="btn secondary" style="margin-top:0.5rem;">Clear Cart</button>
+        <button class="btn-link" data-view="products-view" style="margin-top:0.75rem;">Continue Shopping</button>
+      </aside>
+    </section>
+  </section>
+
+  <!-- PRODUCT DETAIL VIEW -->
+  <section id="product-detail-view" class="view">
+    <section id="product-detail" class="product-detail">
+      <!-- Filled dynamically by script.js -->
+    </section>
+  </section>
+
+  <!-- ABOUT VIEW -->
+  <section id="about-view" class="view">
+    <section class="hero small-hero">
+      <h1>About Hamari Dukaan</h1>
+      <p>Hamari Dukaan is an online tech store focused on making quality gadgets simple, transparent, and affordable for everyday shoppers across India.</p>
+    </section>
+
+    <section class="home-highlight">
+      <div class="home-feature">
+        <h2>Our Story</h2>
+        <p>Hamari Dukaan began with a basic frustration: buying tech online often feels confusing, with too many options, unclear specs, and surprise charges at checkout.</p>
+        <p>To fix that, we created a focused catalog of trusted headphones, wearables, laptops, and accessories, with clear pricing, key details upfront, and a smooth cart experience.</p>
+      </div>
+    </section>
+
+    <section class="home-highlight">
+      <div class="home-feature">
+        <h2>Our Mission</h2>
+        <p>Our mission is to help students, professionals, and families discover the right tech without wasting hours comparing random products and reading endless reviews.</p>
+        <p>Every product page highlights price, warranty, availability, and delivery time so you can quickly decide if an item fits your budget and needs.</p>
+      </div>
+    </section>
+
+    <section class="home-highlight">
+      <div class="home-feature">
+        <h2>What Makes Us Different</h2>
+        <p>Instead of listing thousands of items, Hamari Dukaan focuses on a curated selection, clean design, and fast performance on both mobile and desktop.</p>
+        <p>The storefront is built with modern front‑end best practices: responsive layout, dynamic product rendering, client‑side cart management, and optimized images for a smoother experience.</p>
+      </div>
+    </section>
+
+    <section class="home-highlight">
+      <div class="home-feature">
+        <h2>Looking Ahead</h2>
+        <p>As we grow, we aim to expand into more categories while keeping the interface simple and trustworthy, and eventually connect this front‑end with secure payment and order‑tracking systems.</p>
+        <p>Hamari Dukaan is designed as a solid foundation for a full‑stack ecommerce platform, ready to plug into real backend APIs, inventory management, and customer support tools in the future.</p>
+      </div>
+    </section>
+
+    <!-- Contact block -->
+    <section class="home-highlight">
+      <div class="home-feature">
+        <h2>Contact Us</h2>
+        <p>If you have any questions about products, orders, or this demo project, reach out using the form below or email us directly.</p>
+
+        <p><strong>Email:</strong> <a href="mailto:support@hamaridukaan.in">support@hamaridukaan.in</a></p>
+        <p><strong>Phone / WhatsApp:</strong> +91-90000-00000</p>
+
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Your message has been recorded in this demo.');">
+          <div class="form-row">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" placeholder="Enter your name" required>
+          </div>
+          <div class="form-row">
+            <label for="contact-email">Your Email</label>
+            <input type="email" id="contact-email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-row">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </section>
+</main>
+
+<section class="trust-strip">
+  <p>Secure payments • Easy returns • 24x7 support (demo)</p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Hamari Dukaan. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
